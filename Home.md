@@ -1,1 +1,1 @@
-Welcome to the dungeon-game wiki!
+Welcome to the chili-core wiki!
