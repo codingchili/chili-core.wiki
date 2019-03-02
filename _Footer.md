@@ -1,1 +1,1 @@
-TBD
+This is the main source of documentation of the chili-core framework.
