@@ -3,7 +3,7 @@ Welcome to the chili-core wiki!
 The documentation is a work in progress.
 
 Recommended reading order
-1. [Context](../Context)
+1. [Context](/../Context)
 2. [Services](../Services)
 3. [Listeners](../Listeners)
 4. [Handlers](../Handlers)
